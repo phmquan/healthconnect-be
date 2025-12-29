@@ -1,0 +1,3 @@
+org.springframework.context.ApplicationContextInitializer=\
+vn.healthconnect.be.config.DotenvConfig
+
